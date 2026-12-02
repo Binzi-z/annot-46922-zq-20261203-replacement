@@ -1,0 +1,32 @@
+{
+  "offsetMinutes": 480,
+  "campaignLimit": 2,
+  "slotHourlyLimit": {
+    "home": 1,
+    "parts": 2
+  },
+  "events": [
+    {
+      "id": "e3",
+      "shop": "A",
+      "minuteUtc": 580,
+      "slot": "parts"
+    },
+    {
+      "id": "e2",
+      "shop": "B",
+      "minuteUtc": 540,
+      "slot": "home"
+    },
+    {
+      "id": "e1",
+      "shop": "A",
+      "minuteUtc": 500,
+      "slot": "home"
+    }
+  ],
+  "cancel": [
+    "e3",
+    "e4"
+  ]
+}
